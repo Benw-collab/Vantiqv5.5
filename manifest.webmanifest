@@ -1,0 +1,19 @@
+{
+  "name": "VANTIQ — Understand the market. Master your strategy",
+  "short_name": "VANTIQ",
+  "description": "Professional-grade educational paper trading simulator with centralized market engine, realistic execution, and multi-asset practice.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b121a",
+  "theme_color": "#0b121a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

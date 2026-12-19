@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1018"/>
+      <stop offset="100%" stop-color="#152535"/>
+    </linearGradient>
+    <filter id="glowRed" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowGreen" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <path d="M108 0 H404 A108 108 0 0 1 512 108 V140 H0 V108 A108 108 0 0 1 108 0 Z" fill="#1a2a3a" opacity="0.55"/>
+  <path d="M128 130 L248 390"
+        fill="none"
+        stroke="#ff7480"
+        stroke-width="52"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#glowRed)"/>
+  <path d="M148 148 L242 360"
+        fill="none"
+        stroke="#edf4fa"
+        stroke-width="8"
+        stroke-linecap="round"
+        opacity="0.18"/>
+  <path d="M264 390 L384 130"
+        fill="none"
+        stroke="#3bd6a0"
+        stroke-width="52"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#glowGreen)"/>
+  <path d="M340 118 L392 108 L372 168 Z"
+        fill="#3bd6a0"
+        filter="url(#glowGreen)"/>
+  <path d="M278 360 L372 148"
+        fill="none"
+        stroke="#edf4fa"
+        stroke-width="8"
+        stroke-linecap="round"
+        opacity="0.18"/>
+  <path d="M220 430 h22 M248 418 h22 M276 406 h22"
+        fill="none"
+        stroke="#3bd6a0"
+        stroke-width="10"
+        stroke-linecap="round"
+        opacity="0.85"/>
+  <text x="492" y="488" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif"
+        font-size="36" font-weight="700" fill="#9db0c1" opacity="0.92">V6</text>
+</svg>
